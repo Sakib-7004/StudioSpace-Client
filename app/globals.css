@@ -1,0 +1,5 @@
+@import "tailwindcss";
+@plugin "daisyui" { themes: light --default, dark; }
+:root, [data-theme] { --color-primary: #6d28d9; --color-primary-content: #fff; }
+h1, h2 { font-family: Georgia, serif; font-weight: 700; }
+h2 { font-size: 1.875rem; margin-bottom: 1.5rem; }
