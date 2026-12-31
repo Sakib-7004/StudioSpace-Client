@@ -1,6 +1,13 @@
-// Send /api requests to the Express server, so cookies stay on one domain
-export default {
+// Forward API requests to the Express backend.
+const nextConfig = {
   async rewrites() {
-    return [{ source: "/api/:path*", destination: `${process.env.SERVER_URL}/api/:path*` }];
+    return [
+      {
+        source: "/api/:path*",
+        destination: `${process.env.SERVER_URL}/api/:path*`,
+      },
+    ];
   },
 };
+
+export default nextConfig;
