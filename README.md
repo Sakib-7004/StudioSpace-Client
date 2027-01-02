@@ -1,6 +1,6 @@
 # StudioSpace
 
-Live site: ADD_YOUR_LIVE_URL_HERE
+Live site: https://studio-space-client-sigma.vercel.app/
 
 ## Features
 - Browse, search and filter creative studios by category
@@ -11,7 +11,7 @@ Live site: ADD_YOUR_LIVE_URL_HERE
 - Light and dark theme, responsive design
 
 ## Tech stack
-Next.js (App Router), DaisyUI, Swiper, React Hot Toast, Express, MongoDB, BetterAuth, JWT
+Next.js (App Router), React, Express, MongoDB, BetterAuth, JWT
 
 ## Run locally
 1. Start the server first (see server/README.md)
